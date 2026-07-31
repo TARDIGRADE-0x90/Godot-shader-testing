@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://c6mytxjhn3sce"]
+
+[ext_resource type="Shader" uid="uid://bno6yw0hx6m16" path="res://Shaders/TestShaderMat.gdshader" id="1_775tm"]
+
+[resource]
+shader = ExtResource("1_775tm")
+shader_parameter/replacement_color = Vector3(0, 0, 0)

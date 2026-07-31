@@ -1,0 +1,33 @@
+[gd_scene load_steps=3 format=3 uid="uid://blvxi3ge0uabv"]
+
+[ext_resource type="Script" uid="uid://dc1o24gb6ivd3" path="res://ShaderTestElement.gd" id="1_u8su7"]
+[ext_resource type="Texture2D" uid="uid://b7f76eyjii183" path="res://mask.png" id="2_3gpil"]
+
+[node name="ShaderTestElement" type="VBoxContainer"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.0
+offset_top = -81.5
+offset_right = 48.0
+offset_bottom = 81.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_u8su7")
+
+[node name="Texture" type="TextureRect" parent="."]
+use_parent_material = true
+custom_minimum_size = Vector2(32, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_3gpil")
+
+[node name="UIButton" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Effect Title"

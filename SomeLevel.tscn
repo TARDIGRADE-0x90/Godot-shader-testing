@@ -1,0 +1,71 @@
+[gd_scene load_steps=4 format=3 uid="uid://85hru4cja5kp"]
+
+[ext_resource type="Shader" uid="uid://bejgwawwidbiy" path="res://Shaders/ScreenShader.gdshader" id="1_q74g8"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kcmdl"]
+shader = ExtResource("1_q74g8")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q74g8"]
+size = Vector2(600, 64)
+
+[node name="SomeLevel" type="Node"]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+z_as_relative = false
+material = SubResource("ShaderMaterial_kcmdl")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DirectionalLight2D" type="DirectionalLight2D" parent="."]
+visible = false
+position = Vector2(552, 240)
+color = Color(0.6829522, 0.31761843, 0.31127214, 1)
+blend_mode = 2
+range_layer_max = 1
+
+[node name="Layout" type="Node2D" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Layout"]
+position = Vector2(488, 496)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Layout/StaticBody2D"]
+shape = SubResource("RectangleShape2D_q74g8")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Layout"]
+position = Vector2(936, 592)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Layout/StaticBody2D2"]
+shape = SubResource("RectangleShape2D_q74g8")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Layout"]
+position = Vector2(1400, 488)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Layout/StaticBody2D3"]
+shape = SubResource("RectangleShape2D_q74g8")
+
+[node name="Polygon2D" type="Polygon2D" parent="Layout"]
+position = Vector2(0, 448)
+polygon = PackedVector2Array(0, 0, 144, 128, 328, 192, 0, 192)
+
+[node name="Polygon2D2" type="Polygon2D" parent="Layout"]
+position = Vector2(880, 496)
+polygon = PackedVector2Array(-96, 152, 8, 8, 264, 88, 64, 152)
+
+[node name="Polygon2D3" type="Polygon2D" parent="Layout"]
+position = Vector2(752, 0)
+polygon = PackedVector2Array(0, 0, 400, 0, 312, 64, 248, 64, 248, 288, 192, 384, 128, 192, 64, 64, 32, 40)
+
+[node name="Polygon2D4" type="Polygon2D" parent="Layout"]
+polygon = PackedVector2Array(0, 0, 384, 0, 288, 40, 144, 88, 144, 224, 88, 264, 0, 368)
+
+[node name="Polygon2D5" type="Polygon2D" parent="Layout"]
+position = Vector2(192, 504)
+polygon = PackedVector2Array(0, 0, 240, -48, 568, -48, 520, -16, 368, 40, 288, 48, 200, 16)

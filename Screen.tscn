@@ -1,0 +1,122 @@
+[gd_scene load_steps=18 format=3 uid="uid://jo1j6l1aiucn"]
+
+[ext_resource type="Texture2D" uid="uid://dvxhd4q21btf5" path="res://random_shit.png" id="2_vcv5r"]
+[ext_resource type="PackedScene" uid="uid://bh3rqodivte7e" path="res://ShaderSetter.tscn" id="3_ce0jw"]
+[ext_resource type="Shader" uid="uid://xhmdg4sfljfd" path="res://Shaders/Flash.gdshader" id="3_vcv5r"]
+[ext_resource type="Texture2D" uid="uid://b7kagbcpg1yt0" path="res://yaranaika-cat.png" id="4_hukda"]
+[ext_resource type="Shader" uid="uid://b6qla02swg32b" path="res://Shaders/Scan.gdshader" id="5_iep8d"]
+[ext_resource type="Texture2D" uid="uid://b7f76eyjii183" path="res://mask.png" id="6_kd2ic"]
+[ext_resource type="Shader" uid="uid://3vlknt6ar5mk" path="res://Shaders/FadeSplit.gdshader" id="7_kd2ic"]
+[ext_resource type="Shader" uid="uid://bvivhxajfqwx6" path="res://Shaders/Shift.gdshader" id="8_esytj"]
+[ext_resource type="Shader" uid="uid://cas8qw45pftmi" path="res://Shaders/VaryingTest.gdshader" id="9_p2pga"]
+[ext_resource type="Shader" uid="uid://suik4py6jcox" path="res://Shaders/MixingTest.gdshader" id="10_pr73c"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_iep8d"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_esytj"]
+shader = ExtResource("5_iep8d")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_p2pga"]
+shader = ExtResource("3_vcv5r")
+shader_parameter/flash_color = Color(0, 0, 0, 0)
+shader_parameter/flash_intensity = 4.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pr73c"]
+shader = ExtResource("7_kd2ic")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6imbw"]
+shader = ExtResource("8_esytj")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7fone"]
+shader = ExtResource("9_p2pga")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_occrq"]
+shader = ExtResource("10_pr73c")
+shader_parameter/in_tex = ExtResource("4_hukda")
+
+[node name="Screen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_iep8d")
+position = Vector2(594, 104)
+texture = ExtResource("2_vcv5r")
+
+[node name="ShaderSetter" parent="Sprite2D" node_paths=PackedStringArray("Paintable") instance=ExtResource("3_ce0jw")]
+Duration = 3.0
+Paintable = NodePath("..")
+FlashIntensity = 2.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -398.0
+offset_top = -81.5
+offset_right = 398.0
+offset_bottom = 81.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("4_hukda")
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer"]
+material = SubResource("ShaderMaterial_esytj")
+layout_mode = 2
+texture = ExtResource("6_kd2ic")
+stretch_mode = 3
+
+[node name="TextureRect3" type="TextureRect" parent="HBoxContainer"]
+material = SubResource("ShaderMaterial_p2pga")
+layout_mode = 2
+texture = ExtResource("6_kd2ic")
+stretch_mode = 3
+
+[node name="TextureRect4" type="TextureRect" parent="HBoxContainer"]
+material = SubResource("ShaderMaterial_pr73c")
+layout_mode = 2
+texture = ExtResource("6_kd2ic")
+stretch_mode = 3
+
+[node name="TextureRect5" type="TextureRect" parent="HBoxContainer"]
+material = SubResource("ShaderMaterial_6imbw")
+layout_mode = 2
+texture = ExtResource("6_kd2ic")
+stretch_mode = 3
+
+[node name="TextureRect6" type="TextureRect" parent="HBoxContainer"]
+material = SubResource("ShaderMaterial_7fone")
+layout_mode = 2
+texture = ExtResource("6_kd2ic")
+stretch_mode = 3
+
+[node name="TextureRect7" type="TextureRect" parent="HBoxContainer"]
+material = SubResource("ShaderMaterial_occrq")
+layout_mode = 2
+texture = ExtResource("6_kd2ic")
+stretch_mode = 3
+
+[node name="TextureRect8" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("6_kd2ic")
+stretch_mode = 3
+
+[node name="TextureRect9" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("6_kd2ic")
+stretch_mode = 3
+
+[node name="TextureRect10" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("6_kd2ic")
+stretch_mode = 3
