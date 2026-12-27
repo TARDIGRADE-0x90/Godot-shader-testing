@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://85hru4cja5kp"]
+[gd_scene format=3 uid="uid://85hru4cja5kp"]
 
 [ext_resource type="Shader" uid="uid://bejgwawwidbiy" path="res://Shaders/ScreenShader.gdshader" id="1_q74g8"]
 
@@ -8,11 +8,11 @@ shader = ExtResource("1_q74g8")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q74g8"]
 size = Vector2(600, 64)
 
-[node name="SomeLevel" type="Node"]
+[node name="SomeLevel" type="Node" unique_id=271507540]
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=969212096]
 
-[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1426887691]
 z_as_relative = false
 material = SubResource("ShaderMaterial_kcmdl")
 anchors_preset = 15
@@ -21,51 +21,51 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="DirectionalLight2D" type="DirectionalLight2D" parent="."]
+[node name="DirectionalLight2D" type="DirectionalLight2D" parent="." unique_id=258839854]
 visible = false
 position = Vector2(552, 240)
 color = Color(0.6829522, 0.31761843, 0.31127214, 1)
 blend_mode = 2
 range_layer_max = 1
 
-[node name="Layout" type="Node2D" parent="."]
+[node name="Layout" type="Node2D" parent="." unique_id=626256220]
 
-[node name="StaticBody2D" type="StaticBody2D" parent="Layout"]
+[node name="StaticBody2D" type="StaticBody2D" parent="Layout" unique_id=1713145339]
 position = Vector2(488, 496)
 metadata/_edit_group_ = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Layout/StaticBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Layout/StaticBody2D" unique_id=408778975]
 shape = SubResource("RectangleShape2D_q74g8")
 
-[node name="StaticBody2D2" type="StaticBody2D" parent="Layout"]
+[node name="StaticBody2D2" type="StaticBody2D" parent="Layout" unique_id=2078306499]
 position = Vector2(936, 592)
 metadata/_edit_group_ = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Layout/StaticBody2D2"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Layout/StaticBody2D2" unique_id=1804690987]
 shape = SubResource("RectangleShape2D_q74g8")
 
-[node name="StaticBody2D3" type="StaticBody2D" parent="Layout"]
+[node name="StaticBody2D3" type="StaticBody2D" parent="Layout" unique_id=1342293048]
 position = Vector2(1400, 488)
 metadata/_edit_group_ = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Layout/StaticBody2D3"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Layout/StaticBody2D3" unique_id=381212452]
 shape = SubResource("RectangleShape2D_q74g8")
 
-[node name="Polygon2D" type="Polygon2D" parent="Layout"]
+[node name="Polygon2D" type="Polygon2D" parent="Layout" unique_id=462027547]
 position = Vector2(0, 448)
 polygon = PackedVector2Array(0, 0, 144, 128, 328, 192, 0, 192)
 
-[node name="Polygon2D2" type="Polygon2D" parent="Layout"]
+[node name="Polygon2D2" type="Polygon2D" parent="Layout" unique_id=126946900]
 position = Vector2(880, 496)
 polygon = PackedVector2Array(-96, 152, 8, 8, 264, 88, 64, 152)
 
-[node name="Polygon2D3" type="Polygon2D" parent="Layout"]
+[node name="Polygon2D3" type="Polygon2D" parent="Layout" unique_id=1177911011]
 position = Vector2(752, 0)
 polygon = PackedVector2Array(0, 0, 400, 0, 312, 64, 248, 64, 248, 288, 192, 384, 128, 192, 64, 64, 32, 40)
 
-[node name="Polygon2D4" type="Polygon2D" parent="Layout"]
+[node name="Polygon2D4" type="Polygon2D" parent="Layout" unique_id=1490444638]
 polygon = PackedVector2Array(0, 0, 384, 0, 288, 40, 144, 88, 144, 224, 88, 264, 0, 368)
 
-[node name="Polygon2D5" type="Polygon2D" parent="Layout"]
+[node name="Polygon2D5" type="Polygon2D" parent="Layout" unique_id=971817940]
 position = Vector2(192, 504)
 polygon = PackedVector2Array(0, 0, 240, -48, 568, -48, 520, -16, 368, 40, 288, 48, 200, 16)

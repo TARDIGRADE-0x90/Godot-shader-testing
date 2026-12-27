@@ -58,10 +58,6 @@ vec4 linear_burn(vec4 base, vec4 blend) {
 	return base + blend + 1.0;
 }
 
-void vertex() {
-	// Called for every vertex the material is visible on.
-}
-
 void fragment() {
 	vec4 loaded_tex = textureLod(in_tex, UV, 0.0);
 	vec4 base_color = COLOR;
@@ -69,7 +65,9 @@ void fragment() {
 	//loaded_tex = xor(loaded_tex, loaded_tex);
 	//loaded_tex.a = 0.95;
 	//loaded_tex.g = 0.75;
-	COLOR = color_burn(loaded_tex, base_color) * base_color.a;
+	//COLOR = color_burn(loaded_tex, base_color) * base_color.a;
+	COLOR = mix(COLOR, color_burn(loaded_tex, base_color), loaded_tex.a * 0.5);
+	//COLOR.a = 1.0 - step(COLOR.a, COLOR.a);
 }
 
 //void light() {

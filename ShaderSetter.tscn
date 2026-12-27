@@ -1,9 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://bh3rqodivte7e"]
+[gd_scene format=3 uid="uid://bh3rqodivte7e"]
 
 [ext_resource type="Script" uid="uid://boi8cqoie4mru" path="res://ShaderSetter.gd" id="1_bhi3d"]
 
-[node name="ShaderSetter" type="Node" node_paths=PackedStringArray("FlashTimer")]
+[node name="ShaderSetter" type="Node" unique_id=1346248384 node_paths=PackedStringArray("FlashTimer")]
 script = ExtResource("1_bhi3d")
 FlashTimer = NodePath("FlashTimer")
 
-[node name="FlashTimer" type="Timer" parent="."]
+[node name="FlashTimer" type="Timer" parent="." unique_id=465197036]

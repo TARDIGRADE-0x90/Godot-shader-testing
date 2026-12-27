@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bnhs7jap5uhhc"
+path="res://.godot/imported/compute_example.glsl-e4c0c0b4e0040931a7bb8ae9e0f4d62f.res"
+
+[deps]
+
+source_file="res://ComputeShader/compute_example.glsl"
+dest_files=["res://.godot/imported/compute_example.glsl-e4c0c0b4e0040931a7bb8ae9e0f4d62f.res"]
+
+[params]
+
